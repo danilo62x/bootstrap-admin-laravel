@@ -6,8 +6,6 @@
 
 Bootstrap Admin / Laravel é a implementação em Laravel do layout admin Bootstrap: 5 templates irmãos compartilham as mesmas 25 telas e a mesma identidade visual, um por stack. Este aqui é feito com Laravel 11 e Blade, estilizado com Bootstrap 5.3 compilado a partir do Sass. Autenticação e dados são fictícios, então a aplicação inteira roda sem backend. Vem com tema claro e escuro, três idiomas e pipeline de assets com Vite.
 
-Demonstração ao vivo: https://template.dev.br/preview/bootstrap-admin-laravel/
-
 ## Páginas incluídas
 
 25 views Blade em `resources/views/pages/`:
@@ -118,11 +116,7 @@ Este repositório é uma de 5 implementações do mesmo layout admin Bootstrap. 
 - Angular 19: https://github.com/danilo62x/bootstrap-admin-angular
 - Static HTML: https://github.com/danilo62x/bootstrap-admin-html
 
-O catálogo completo de templates gratuitos e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupar tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=bootstrap-admin-laravel
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
